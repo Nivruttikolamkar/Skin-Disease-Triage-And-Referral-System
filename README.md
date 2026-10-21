@@ -245,3 +245,16 @@ When a patient inputs their city (*e.g., Chicago, London, Mumbai, Delhi*):
 - **Mapping & Location Services**: Google Maps Places API.
 - **PDF Generation Engine**: ReportLab & PyQRCode.
 - **Department**: Data Science & AI Engineering Capstone Project.
+
+### Database Setup (PostgreSQL)
+
+1. Install PostgreSQL and pgAdmin 4.
+2. In pgAdmin Query Tool, run:
+```sql
+   CREATE USER dermai_user WITH PASSWORD 'your_password';
+   CREATE DATABASE dermai_db OWNER dermai_user;
+```
+3. Copy `.env.example` to `.env` and fill in your values.
+4. Install dependencies: `pip install -r requirements.txt`
+5. Create tables: `python create_tables.py`
+6. Run the app: `python app.py`

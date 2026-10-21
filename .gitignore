@@ -38,3 +38,28 @@ training_artifacts/*.h5
 Thumbs.db
 Desktop.ini
 .DS_Store
+
+
+.env
+venv/
+__pycache__/
+
+
+
+# Secrets
+.env
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Database files
+*.db
+instance/
+
+# Patient images aur reports (privacy)
+static/uploads/*
+static/reports/*
+!static/uploads/.gitkeep
+!static/reports/.gitkeep

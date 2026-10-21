@@ -39,7 +39,15 @@ MAX_FILE_SIZE_MB = 5
 app = Flask(__name__)
 app.config["SECRET_KEY"] = "a11d7819b2e12c70e2aceda7eac73be4389befa54cc873e85cd48e346919b3e3"
 app.secret_key = app.config["SECRET_KEY"]
-app.config["SQLALCHEMY_DATABASE_URI"] = "sqlite:///database.db"
+import os
+from dotenv import load_dotenv
+
+load_dotenv()   # .env file ki values load karta hai
+
+app.config['SQLALCHEMY_DATABASE_URI'] = os.getenv('DATABASE_URL')
+app.config['SQLALCHEMY_TRACK_MODIFICATIONS'] = False
+app.config['SECRET_KEY'] = os.getenv('SECRET_KEY')
+
 app.config["GOOGLE_MAPS_API_KEY"] = os.environ.get("GOOGLE_MAPS_API_KEY", "")
 db.init_app(app)
 
