@@ -1,10 +1,12 @@
 """Flask application for the Intelligent Dermatology Triage system."""
+from sqlalchemy import func
 from datetime import datetime
 from functools import wraps
 import os
 import uuid
 
 import tensorflow as tf
+from dotenv import load_dotenv
 from flask import (
     Flask, request, render_template, redirect,
     url_for, flash, send_from_directory
@@ -23,7 +25,9 @@ from pdf_report import generate_pdf_report
 from roboflow_api import get_cancer_risk_screening
 from dermatologist_search import get_nearby_dermatologists
 
-BASE_DIR = r"C:\Users\VICTUS\Videos\Final_year_project"
+load_dotenv()
+
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 MODEL_PATH = os.path.join(BASE_DIR, "training_artifacts",
                           "final_model_consolidated.keras")
 CLASS_LIST_FILE = os.path.join(BASE_DIR, "class_list_consolidated.txt")
@@ -37,16 +41,14 @@ MAX_FILE_SIZE_MB = 5
 
 # 1. Initialize the Flask application once
 app = Flask(__name__)
-app.config["SECRET_KEY"] = "a11d7819b2e12c70e2aceda7eac73be4389befa54cc873e85cd48e346919b3e3"
-app.secret_key = app.config["SECRET_KEY"]
-import os
-from dotenv import load_dotenv
-
-load_dotenv()   # .env file ki values load karta hai
-
-app.config['SQLALCHEMY_DATABASE_URI'] = os.getenv('DATABASE_URL')
-app.config['SQLALCHEMY_TRACK_MODIFICATIONS'] = False
-app.config['SECRET_KEY'] = os.getenv('SECRET_KEY')
+default_database_path = os.path.join(
+    BASE_DIR, "instance", "dermai.db"
+).replace(os.sep, "/")
+app.config["SQLALCHEMY_DATABASE_URI"] = (
+    os.getenv("DATABASE_URL") or f"sqlite:///{default_database_path}"
+)
+app.config["SQLALCHEMY_TRACK_MODIFICATIONS"] = False
+app.config["SECRET_KEY"] = os.getenv("SECRET_KEY") or os.urandom(32).hex()
 
 app.config["GOOGLE_MAPS_API_KEY"] = os.environ.get("GOOGLE_MAPS_API_KEY", "")
 db.init_app(app)
@@ -254,7 +256,7 @@ def predict():
 
         if screening and screening["flagged"]:
             predicted_class = screening["class_name"]
-            confidence = screening["confidence"] / 100.0  
+            confidence = screening["confidence"] / 100.0
             flash(
                 f"⚠️ Secondary screening flagged a possible {predicted_class} "
                 f"pattern ({screening['confidence']}% confidence). URGENT dermatologist evaluation recommended.",
@@ -310,7 +312,8 @@ def predict():
         return redirect(url_for("dashboard"))
 
     # 10. Fetch Nearby Dermatologists (Google Maps API) & Generate PDF Report
-    nearby_info = get_nearby_dermatologists(city, app.config.get("GOOGLE_MAPS_API_KEY"))
+    nearby_info = get_nearby_dermatologists(
+        city, app.config.get("GOOGLE_MAPS_API_KEY"))
 
     patient_dict = {
         "name": current_user.name,
@@ -325,7 +328,8 @@ def predict():
         pdf_filename = f"report_{unique_id}.pdf"
         pdf_path = os.path.join(REPORT_FOLDER, pdf_filename)
         report_id, _ = generate_pdf_report(
-            patient_dict, {"predicted_class": predicted_class, "confidence": round(confidence * 100, 2)}, 
+            patient_dict, {"predicted_class": predicted_class,
+                           "confidence": round(confidence * 100, 2)},
             risk, img_path, gradcam_path or img_path, pdf_path, case.id, nearby_info=nearby_info
         )
         case.report_id = report_id
@@ -355,7 +359,8 @@ def view_result(case_id):
     except Exception:
         pass
 
-    nearby_info = get_nearby_dermatologists(case.city or "N/A", app.config.get("GOOGLE_MAPS_API_KEY"))
+    nearby_info = get_nearby_dermatologists(
+        case.city or "N/A", app.config.get("GOOGLE_MAPS_API_KEY"))
 
     return render_template(
         "result.html",
@@ -401,7 +406,14 @@ def admin_dashboard():
 def admin_users():
     """List all registered users for the admin."""
     users = User.query.order_by(User.created_at.desc()).all()
-    return render_template("admin_users.html", users=users)
+    doctors = [u for u in users if (u.role or "").lower() == "doctor"]
+    patients = [u for u in users if (u.role or "").lower() == "patient"]
+    return render_template(
+        "admin_users.html",
+        users=users,
+        doctors=doctors,
+        patients=patients,
+    )
 
 
 @app.route("/admin/create-doctor", methods=["GET", "POST"])
@@ -502,4 +514,4 @@ def server_error(_error):
 if __name__ == "__main__":
     with app.app_context():
         db.create_all()
-    app.run(debug=True)
+    app.run(debug=os.getenv("FLASK_DEBUG", "").lower() == "1")

@@ -1,0 +1,246 @@
+Disease_label
+Vitiligo                                                 601
+Tinea Cruris                                             545
+Tinea Corporis                                           323
+Scabies                                                  183
+Acne                                                     181
+Psoriasis                                                159
+Eczema                                                   156
+Contact Dermatitis                                       141
+Tinea Faciei                                             137
+Steroid Modified Tinea                                   114
+Candidal Intertrigo                                      112
+Alopecia Areata                                           83
+Melasma                                                   80
+Tinea Versicolor                                          78
+Acne Conglobata                                           76
+Infected Eczema                                           73
+Topical Steroid Damaged Face                              64
+Seborrheic Dermatitis                                     60
+Lichen Planus                                             57
+Photodermatitis                                           55
+Scrotal Dermatitis                                        54
+Post-Inflammatory hyperpigmentation                       54
+Urticaria                                                 52
+Xerosis                                                   48
+Pruritic Urticarial Papules                               48
+Pyoderma                                                  45
+Onychomycosis                                             44
+Candidal Balanoposthitis                                  42
+Palmoplantar Keratoderma                                  41
+Pemphigus vulgaris                                        39
+No Definite Diagnosis                                     37
+Insect Bite Reaction                                      37
+Truncal Acne                                              35
+Prurigo nodularis                                         34
+Nodular Scabies                                           34
+Herpes Zoster                                             33
+Polymorphous Light Eruption                               33
+Chronic plaque psoriasis                                  33
+Tinea Capitis                                             32
+Furuncle                                                  32
+Allergic Contact Dermatitis                               32
+Scabies Infected                                          32
+Atopic Dermatitis                                         30
+Lichen Simplex Chronicus                                  29
+Wart                                                      27
+Pityriasis Alba                                           27
+Androgenic Alopecia                                       26
+Impetigo                                                  24
+Candidal Vulvovaginitis                                   24
+Folliculitis                                              23
+Guttate Psoriasis                                         22
+Tinea                                                     22
+Acrochordon                                               21
+Keloid                                                    21
+Lichen Planus pigmentosus                                 21
+Cheilitis                                                 20
+Acne Scars                                                20
+Nevocytic nevus                                           17
+Dermatosis Papulosa Nigra                                 17
+Traction alopecia                                         17
+Tinea Manuum                                              17
+Actinic Dermatitis                                        16
+Tinea pedis                                               16
+Chronic actinic dermatitis                                15
+Textile Dermatitis                                        15
+Molluscum Contagiosum                                     14
+Burn of skin                                              14
+Fixed Drug Eruption                                       14
+Lichen nitidus                                            14
+Hidradenitis                                              14
+Prurigo Simplex                                           14
+Phytophotodermatitis                                      14
+Scar Condition                                            13
+Chickenpox exanthem                                       13
+Vasculitis                                                12
+Hemangioma                                                12
+Sebaceous Cyst                                            12
+Discoid Lupus Erythematosus                               12
+Ear Eczema                                                12
+Hypertrophic Scar / Keloid                                12
+Verruca Vulgaris                                          12
+Epidermolysis Bullosa Simplex                             12
+Milia                                                     11
+Hansen's disease                                          11
+Sweat Dermatitis                                          10
+Keratoderma                                               10
+Epidermal nevus                                           10
+Basal Cell Carcinoma                                      10
+Post-Inflammatory hypopigmentation                        10
+Pustular Scabies                                          10
+Hypertrophic Lichen Planus                                10
+Fissure Foot                                               9
+Idiopathic Guttate Hypomelanosis                           9
+Diabetic Ulcer                                             9
+Disseminated Eczema                                        9
+Pityriasis rosea                                           9
+Keratosis pilaris                                          9
+Port wine stain                                            8
+Chronic Bullous Disease of Childhood                       8
+Psoriasis Vulgaris                                         8
+Steroid Induced Facies                                     8
+Chromoblastomycosis                                        8
+Pityriasis lichenoides chronica                            8
+Pruritic dermatitis                                        7
+Epidermolysis Bullosa                                      7
+Cherry Angioma                                             7
+Striae                                                     7
+Scleroderma                                                7
+Mycetoma                                                   7
+Seborrheic Keratosis                                       7
+Folliculitis Decalvans                                     7
+Xerosis vulgaris                                           7
+Dryness (xerosis)                                          7
+Acanthosis nigricans                                       7
+Paederus dermatitis                                        7
+Pellagra dermatitis                                        7
+Cutaneous amyloidosis                                      6
+Infected Keratoderma                                       6
+Lichen sclerosus                                           6
+Diaper Dermatitis                                          6
+Viral exanthem                                             6
+Squamous Cell Carcinoma                                    5
+Phrynoderma                                                5
+Infected Tinea                                             5
+Trichoepithelioma                                          5
+Keloid Milium                                              5
+Darier's disease                                           5
+Lipoma                                                     5
+Varicella Zoster                                           5
+Oral Candidiasis                                           5
+Prurigo                                                    5
+Drug eruption                                              5
+Lichen planopilaris                                        5
+Sunburn                                                    4
+Ulcer                                                      4
+Lichenoid eruption                                         4
+Sun damaged skin                                           4
+Mycosis fungoides                                          4
+Urticarial vasculitis                                      4
+Herpes genitalis                                           4
+Kumkum Dermatitis                                          4
+Granuloma pyogenic                                         4
+Ecthyma                                                    4
+Lupus vulgaris                                             4
+Phimosis                                                   4
+Varicose vein                                              3
+Paronychia                                                 3
+Mucosal Ulcer or Cyst                                      3
+Skin ulcer                                                 3
+Acne Keloidalis                                            3
+Lichen striatus                                            3
+Bullous Pemphigoid                                         3
+Drug Rash                                                  3
+Palmar psoriasis                                           3
+Reticulate acropigmentation of Dohi                        3
+Herpes Labialis                                            3
+Dry Discoid Eczema                                         3
+Syphilis                                                   3
+Keratolysis Exfoliativa                                    3
+Seborrheic Melanosis                                       3
+Facial hypermelanosis                                      3
+Demodicosis                                                3
+Erythema Annulare Centrifugum                              3
+Rosacea                                                    3
+Cutaneous sarcoidosis                                      3
+Tinea Infected with secondary bacterial Infection          3
+Maduromycosis                                              3
+GeographicTongue                                           2
+Neurofibroma                                               2
+Congenital Disease                                         2
+Contact purpura                                            2
+Linear Lichen Planus                                       2
+Contact Dermatitis with secondary infection                2
+Erythema multiforme                                        2
+Angioedema                                                 2
+Ecchymosis                                                 2
+Pseudomonas                                                2
+Nevus Depigmentosis                                        2
+Melanoma                                                   2
+Itchy skin eruption                                        2
+Anetoderma                                                 2
+Ophiasis                                                   2
+Zoon's Balanitis                                           2
+Crusted eczematous dermatitis                              2
+Pyoderma gangrenosum                                       2
+Epidermodysplasia Verruciformis                            2
+Staphylococcal Scalded Skin Syndrome                       2
+Nail dystrophy                                             2
+Foot ulcer                                                 2
+Granuloma annulare                                         2
+Nevus anemicus                                             2
+Necrotizing Fasciitis                                      2
+Lichen spinulosus                                          2
+Corn                                                       2
+Infected Nodule                                            1
+Tick bite                                                  1
+Xanthelasma Palpebrarum                                    1
+Miliaria                                                   1
+Keratoderma with Secondary Infection                       1
+Cutaneous Anthrax                                          1
+Nutritional Dermatitis                                     1
+Eczemated Tinea                                            1
+White piedra                                               1
+Xanthoma                                                   1
+Morphea                                                    1
+Dermatofibroma                                             1
+Becker nevus                                               1
+Cutaneous larva migrans                                    1
+Bullous Fixed Drug Eruption                                1
+Nevus sebaceous                                            1
+Gutted Lichen Planus                                       1
+Steatocystoma Multiplex                                    1
+Pseudolymphoma                                             1
+Pseudoepitheliomatous keratotic & micaceous balanitis      1
+Pseudofolliculitis barbae                                  1
+Inverse psoriasis                                          1
+Mongolian spot                                             1
+Kyrle���������s Disease                                    1
+Hyperpigmentation disorder                                 1
+Pseudo lymphoma                                            1
+Infection of toe web                                       1
+Purpuric Dermatoses                                        1
+Chronic eczema with secondary infection                    1
+Pustular psoriasis                                         1
+Cellulitis                                                 1
+Inflammatory Linear Verrucous Epidermal Nevus              1
+Pemphigus foliaceus                                        1
+Syringoma                                                  1
+Pigmented purpuric eruption                                1
+Nodular vasculitis                                         1
+Mucus Cyst                                                 1
+Balanitis                                                  1
+Bowen's Metastasis                                         1
+Keratoacanthoma                                            1
+Cyst                                                       1
+Ochronosis                                                 1
+Lichen simplex                                             1
+Hyper Hydrosis                                             1
+Perioral dermatitis                                        1
+Erythrasma                                                 1
+Haemorrhoids                                               1
+Kerion                                                     1
+Myxoid Cyst                                                1
+Trophic Ulcer                                              1
+SLE - Systemic lupus erythematosus-related syndrome        1

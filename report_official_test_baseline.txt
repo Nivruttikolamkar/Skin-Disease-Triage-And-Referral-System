@@ -1,0 +1,28 @@
+                 old_val(leaky)  official_test  official_test+T
+accuracy                 0.7637         0.7004           0.7004
+precision_macro          0.7422         0.6742           0.6742
+recall_macro             0.6985         0.6552           0.6552
+f1_macro                 0.7098         0.6597           0.6597
+roc_auc_ovr              0.9405         0.9245           0.9251
+log_loss                 0.9130         1.1503           0.9398
+mcc                      0.6896         0.6130           0.6130
+kappa                    0.6888         0.6113           0.6113
+ece                         NaN         0.1563           0.0540
+
+                          precision    recall  f1-score   support
+
+                    Acne      0.848     0.848     0.848        33
+         Alopecia Areata      1.000     0.917     0.957        12
+     Candidal Intertrigo      0.480     0.429     0.453        28
+     Eczema & Dermatitis      0.511     0.407     0.453        59
+                 Melasma      0.591     0.812     0.684        16
+               Psoriasis      0.520     0.394     0.448        33
+                 Scabies      0.576     0.463     0.514        41
+Tinea (Fungal Infection)      0.716     0.816     0.763       201
+                Vitiligo      0.826     0.811     0.818       111
+
+                accuracy                          0.700       534
+               macro avg      0.674     0.655     0.660       534
+            weighted avg      0.692     0.700     0.693       534
+
+95% CI accuracy 0.657 - 0.746 | macro-F1 0.605 - 0.701

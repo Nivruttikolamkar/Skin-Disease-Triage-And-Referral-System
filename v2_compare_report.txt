@@ -1,0 +1,65 @@
+Temperatures: {'old_baseline': 1.663, 'new_baseline': 1.847, 'expanded': 1.344}
+
+===== VIEW A_base_mapping (534 images) =====
+             old_baseline  new_baseline  expanded
+accuracy           0.7004        0.6891    0.6760
+macro_f1           0.6597        0.6530    0.6350
+mcc                0.6130        0.6001    0.5902
+roc_auc            0.9245        0.9302    0.9236
+logloss_raw        1.1503        1.1138    1.0303
+logloss_cal        0.9398        0.9127    0.9743
+ece_raw            0.1563        0.1567    0.0928
+ece_cal            0.0540        0.0441    0.0610
+
+Per-class recall:
+                          old_baseline  new_baseline  expanded    n
+Acne                             0.848         0.788     0.848   33
+Alopecia Areata                  0.917         0.917     0.917   12
+Candidal Intertrigo              0.429         0.429     0.393   28
+Eczema & Dermatitis              0.407         0.424     0.542   59
+Melasma                          0.812         0.875     0.812   16
+Psoriasis                        0.394         0.394     0.424   33
+Scabies                          0.463         0.488     0.512   41
+Tinea (Fungal Infection)         0.816         0.781     0.746  201
+Vitiligo                         0.811         0.811     0.730  111
+
+95% CI (patient bootstrap):
+  old_baseline  accuracy 0.657 to 0.746 | macro-F1 0.605 to 0.701
+  new_baseline  accuracy 0.645 to 0.732 | macro-F1 0.592 to 0.695
+  expanded      accuracy 0.631 to 0.720 | macro-F1 0.567 to 0.681
+
+Paired differences (full-sample diff, bootstrap CI):
+  new_baseline - old_baseline: accuracy -0.011 (CI -0.040 to 0.017) | macro-F1 -0.007 (CI -0.051 to 0.030)
+  expanded - new_baseline: accuracy -0.013 (CI -0.040 to 0.017) | macro-F1 -0.018 (CI -0.052 to 0.017)
+
+===== VIEW B_expanded_mapping (585 images) =====
+             old_baseline  new_baseline  expanded
+accuracy           0.6581        0.6530    0.6393
+macro_f1           0.6310        0.6282    0.6091
+mcc                0.5693        0.5630    0.5482
+roc_auc            0.9152        0.9190    0.9153
+logloss_raw        1.3330        1.2870    1.1168
+logloss_cal        1.0557        1.0133    1.0435
+ece_raw            0.1895        0.1865    0.1134
+ece_cal            0.0784        0.0547    0.0515
+
+Per-class recall:
+                          old_baseline  new_baseline  expanded    n
+Acne                             0.848         0.788     0.848   33
+Alopecia Areata                  0.917         0.917     0.917   12
+Candidal Intertrigo              0.429         0.429     0.393   28
+Eczema & Dermatitis              0.330         0.368     0.425  106
+Melasma                          0.812         0.875     0.812   16
+Psoriasis                        0.351         0.351     0.378   37
+Scabies                          0.463         0.488     0.512   41
+Tinea (Fungal Infection)         0.816         0.781     0.746  201
+Vitiligo                         0.811         0.811     0.730  111
+
+95% CI (patient bootstrap):
+  old_baseline  accuracy 0.614 to 0.704 | macro-F1 0.572 to 0.673
+  new_baseline  accuracy 0.613 to 0.696 | macro-F1 0.565 to 0.672
+  expanded      accuracy 0.595 to 0.684 | macro-F1 0.545 to 0.656
+
+Paired differences (full-sample diff, bootstrap CI):
+  new_baseline - old_baseline: accuracy -0.005 (CI -0.032 to 0.022) | macro-F1 -0.003 (CI -0.041 to 0.033)
+  expanded - new_baseline: accuracy -0.014 (CI -0.039 to 0.010) | macro-F1 -0.019 (CI -0.050 to 0.012)
